@@ -23,12 +23,7 @@
           </mesh>
         </geometry>
      <material>
-          <script>
-            <uri>model://Zed_dummy/materials/scripts</uri>
-            <uri>model://Zed_dummy/materials/textures</uri>
-            <name>silver_zed</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

@@ -11,12 +11,7 @@
           </mesh>
         </geometry>
        	<material>
-          <script>
-            <uri>model://door_3d/materials/scripts</uri>
-            <uri>model://door_3d/materials/textures</uri>
-            <name>door_3d</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>
@@ -42,12 +37,7 @@
           </mesh>
         </geometry>
            	<material>
-          <script>
-            <uri>model://door_3d/materials/scripts</uri>
-            <uri>model://door_3d/materials/textures</uri>
-            <name>door_handle</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

@@ -58,12 +58,7 @@
           </shader>
         </material-->
 	<material>
-          <script>
-            <uri>model://mug_beer/materials/scripts</uri>
-            <uri>model://mug_beer/materials/textures</uri>
-            <name>beer</name>
-          </script>
-        </material>
+</material>
       </visual>
       <collision name='collision'>
         <laser_retro>0</laser_retro>

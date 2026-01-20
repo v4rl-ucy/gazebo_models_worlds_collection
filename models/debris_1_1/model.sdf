@@ -23,12 +23,7 @@
           </mesh>
         </geometry>
 	<material>
-          <script>
-            <uri>model://debris_1_1/materials/scripts</uri>
-            <uri>model://debris_1_1/materials/textures</uri>
-            <name>debris_1</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

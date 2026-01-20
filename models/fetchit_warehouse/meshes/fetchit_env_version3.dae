@@ -12,31 +12,31 @@
   </asset>
   <library_images>
     <image id="rock1_JPG" name="rock1_JPG">
-      <init_from>rock1.JPG</init_from>
+      <init_from>../materials/textures/rock1.JPG</init_from>
     </image>
     <image id="box_labels_png" name="box_labels_png">
-      <init_from>box_labels.png</init_from>
+      <init_from>../materials/textures/box_labels.png</init_from>
     </image>
     <image id="Logo-TheConstruct-primario-NEW-tagline-2_jpg" name="Logo-TheConstruct-primario-NEW-tagline-2_jpg">
-      <init_from>Logo-TheConstruct-primario-NEW-tagline-2.jpg</init_from>
+      <init_from>../materials/textures/Logo-TheConstruct-primario-NEW-tagline-2.jpg</init_from>
     </image>
     <image id="fetchit_manipulation_challenge_logo_png" name="fetchit_manipulation_challenge_logo_png">
-      <init_from>fetchit_manipulation_challenge_logo.png</init_from>
+      <init_from>../materials/textures/fetchit_manipulation_challenge_logo.png</init_from>
     </image>
     <image id="FetchLogo-1024x388_png" name="FetchLogo-1024x388_png">
-      <init_from>FetchLogo-1024x388.png</init_from>
+      <init_from>../materials/textures/FetchLogo-1024x388.png</init_from>
     </image>
     <image id="SCHUNK_logo_jpg" name="SCHUNK_logo_jpg">
-      <init_from>SCHUNK_logo.jpg</init_from>
+      <init_from>../materials/textures/SCHUNK_logo.jpg</init_from>
     </image>
     <image id="EandM_jpg" name="EandM_jpg">
-      <init_from>EandM.jpg</init_from>
+      <init_from>../materials/textures/EandM.jpg</init_from>
     </image>
     <image id="icra2019-poster-image_png" name="icra2019-poster-image_png">
-      <init_from>icra2019-poster-image.png</init_from>
+      <init_from>../materials/textures/icra2019-poster-image.png</init_from>
     </image>
     <image id="SICK_V2_WHITE_jpg" name="SICK_V2_WHITE_jpg">
-      <init_from>SICK_V2_WHITE.jpg</init_from>
+      <init_from>../materials/textures/SICK_V2_WHITE.jpg</init_from>
     </image>
   </library_images>
   <library_effects>

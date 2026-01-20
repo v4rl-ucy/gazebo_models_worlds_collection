@@ -10,12 +10,7 @@
           </box>
         </geometry>
           	<material>
-          <script>
-            <uri>model://door/materials/scripts</uri>
-            <uri>model://door/materials/textures</uri>
-            <name>door</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

@@ -12,12 +12,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <uri>model://side_table_3/materials/scripts</uri>
-            <uri>model://side_table_3/materials/textures</uri>
-            <name>side_table_3</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

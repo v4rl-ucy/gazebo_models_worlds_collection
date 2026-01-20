@@ -12,12 +12,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -38,12 +33,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -64,12 +54,7 @@
           </box>
         </geometry>
             	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -90,12 +75,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -132,12 +112,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -154,12 +129,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -180,12 +150,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -206,12 +171,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -248,12 +208,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -270,12 +225,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -296,12 +246,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -322,12 +267,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -348,12 +288,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -384,12 +319,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -410,12 +340,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -436,12 +361,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -462,12 +382,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -488,12 +403,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -514,12 +424,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -540,12 +445,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -566,12 +466,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -592,12 +487,7 @@
           </box>
         </geometry>
          	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -618,12 +508,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -644,12 +529,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -689,12 +569,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -715,12 +590,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -741,12 +611,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -767,12 +632,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -793,12 +653,7 @@
           </box>
         </geometry>
              	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -819,12 +674,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -860,12 +710,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -886,12 +731,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -912,12 +752,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -938,12 +773,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -975,12 +805,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -1001,12 +826,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -1027,12 +847,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -1070,12 +885,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -1099,12 +909,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -1128,12 +933,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -1157,12 +957,7 @@
           </box>
         </geometry>
         	<material>
-          <script>
-            <uri>model://office_env_w/materials/scripts</uri>
-            <uri>model://office_env_w/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>

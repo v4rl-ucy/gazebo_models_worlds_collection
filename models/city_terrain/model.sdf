@@ -3,7 +3,7 @@
   <model name="city_terrain">
     <static>true</static>
     <link name="link">
-      <pose>0 0 -5 0 0 0</pose>
+      <pose>0 0 -7.5 0 0 0</pose>
 
       <collision name="collision">
         <geometry>
@@ -66,7 +66,7 @@
 
             <uri>model://city_terrain/materials/textures/city_terrain.jpg</uri>
             <size>500 500 75</size>
-            <pos>40 -20 -5</pos>
+            <pos>40 -20 -7.5</pos>
           </heightmap>
         </geometry>
       </visual>

@@ -11,12 +11,7 @@
           </mesh>
         </geometry>
         	<material>
-          <script>
-            <uri>model://coffee_machine/materials/scripts</uri>
-            <uri>model://coffee_machine/materials/textures</uri>
-            <name>coffee_body</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>0</cast_shadows>
         <transparency>0</transparency>
       </visual>
@@ -42,12 +37,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <uri>model://coffee_machine/materials/scripts</uri>
-            <uri>model://coffee_machine/materials/textures</uri>
-            <name>coffee_panel</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>0</cast_shadows>
         <transparency>0</transparency>
       </visual>
@@ -73,12 +63,7 @@
           </mesh>
         </geometry>
          	<material>
-          <script>
-            <uri>model://coffee_machine/materials/scripts</uri>
-            <uri>model://coffee_machine/materials/textures</uri>
-            <name>coffee_shaft</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>0</cast_shadows>
         <transparency>0</transparency>
       </visual>
@@ -104,12 +89,7 @@
           </mesh>
         </geometry>
           	<material>
-          <script>
-            <uri>model://coffee_machine/materials/scripts</uri>
-            <uri>model://coffee_machine/materials/textures</uri>
-            <name>coffee_drain</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>0</cast_shadows>
         <transparency>0</transparency>
       </visual>

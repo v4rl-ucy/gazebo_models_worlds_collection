@@ -12,11 +12,7 @@
         </geometry>
         <material>
           <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0.1 0.3 0.5 1</ambient>
+<ambient>0.1 0.3 0.5 1</ambient>
           <diffuse>0.2 0.4 0.5 1</diffuse>
           <specular>0.01 0.01 0.01 1</specular>
           <emissive>0 0 0 1</emissive>
@@ -48,12 +44,7 @@
           </mesh>
         </geometry>
        	<material>
-          <script>
-            <uri>model://book_open/materials/scripts</uri>
-            <uri>model://book_open/materials/textures</uri>
-            <name>book_page</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>
@@ -82,11 +73,7 @@
         </geometry>
         <material>
           <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>1 1 1 1</ambient>
+<ambient>1 1 1 1</ambient>
           <diffuse>1 1 1 1</diffuse>
           <specular>0.01 0.01 0.01 1</specular>
           <emissive>0 0 0 1</emissive>

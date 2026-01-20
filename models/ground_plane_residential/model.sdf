@@ -28,11 +28,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Residential</name>
-          </script>
-        </material>
+</material>
       </visual>
     </link>
   </model>

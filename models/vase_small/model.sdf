@@ -22,12 +22,7 @@
           </shader>
         </material-->
      <material>
-          <script>
-            <uri>model://vase_small/materials/scripts</uri>
-            <uri>model://vase_small/materials/textures</uri>
-            <name>vase_pattern1</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

@@ -12,13 +12,13 @@
   </asset>
   <library_images>
     <image id="coke_uv_map_jpg" name="coke_uv_map_jpg">
-      <init_from>coke_uv_map.jpg</init_from>
+      <init_from>../materials/textures/coke_uv_map.jpg</init_from>
     </image>
     <image id="can_ring_pull_end_centre_png" name="can_ring_pull_end_centre_png">
-      <init_from>can_ring_pull_end_centre.png</init_from>
+      <init_from>../materials/textures/can_ring_pull_end_centre.png</init_from>
     </image>
     <image id="aluminum_jpg" name="aluminum_jpg">
-      <init_from>aluminum.jpg</init_from>
+      <init_from>../materials/textures/aluminum.jpg</init_from>
     </image>
   </library_images>
   <library_effects>

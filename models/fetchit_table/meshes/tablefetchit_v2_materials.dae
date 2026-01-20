@@ -12,10 +12,10 @@
   </asset>
   <library_images>
     <image id="FetchLogo-1024x388_png_001" name="FetchLogo-1024x388_png_001">
-      <init_from>FetchLogo-1024x388.png.001.png</init_from>
+      <init_from>../materials/textures/FetchLogo-1024x388.png.001.png</init_from>
     </image>
     <image id="white_png" name="white_png">
-      <init_from>white.png</init_from>
+      <init_from>../materials/textures/white.png</init_from>
     </image>
   </library_images>
   <library_effects>

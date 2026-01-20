@@ -103,7 +103,7 @@
   </library_lights>
   <library_images>
     <image id="Untitled" name="Untitled">
-      <init_from>building.png</init_from>
+      <init_from>../materials/textures/building.png</init_from>
     </image>
   </library_images>
   <library_effects>

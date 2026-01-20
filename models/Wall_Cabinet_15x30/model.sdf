@@ -31,11 +31,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>1 0.764706 0.305882 1</ambient>
+<ambient>1 0.764706 0.305882 1</ambient>
         </material>
       </visual>
      </link>
@@ -95,11 +91,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>1 0.764706 0.305882 1</ambient>
+<ambient>1 0.764706 0.305882 1</ambient>
         </material>
       </visual>
      </link>
@@ -158,11 +150,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>1 0.764706 0.305882 1</ambient>
+<ambient>1 0.764706 0.305882 1</ambient>
         </material>
       </visual>
       </link>
@@ -212,11 +200,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>1 0.764706 0.305882 1</ambient>
+<ambient>1 0.764706 0.305882 1</ambient>
         </material>
       </visual>
  
@@ -251,11 +235,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>1 0.764706 0.305882 1</ambient>
+<ambient>1 0.764706 0.305882 1</ambient>
         </material>
       </visual>
       <pose frame=''>-0.181124 0 0 0 0 -1.5708</pose>
@@ -290,11 +270,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>1 0.764706 0.305882 1</ambient>
+<ambient>1 0.764706 0.305882 1</ambient>
         </material>
       </visual>
     </link>
@@ -353,11 +329,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>1 0.764706 0.305882 1</ambient>
+<ambient>1 0.764706 0.305882 1</ambient>
         </material>
       </visual>
     </link>

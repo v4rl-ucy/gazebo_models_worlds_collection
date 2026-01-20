@@ -11,12 +11,7 @@
           </mesh>
         </geometry>
           <material>
-          <script>
-            <uri>model://file_cabinet_large/materials/scripts</uri>
-            <uri>model://file_cabinet_large/materials/textures</uri>
-            <name>file_black</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

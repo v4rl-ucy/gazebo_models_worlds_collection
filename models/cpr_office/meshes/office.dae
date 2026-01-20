@@ -230,28 +230,28 @@
   </library_effects>
   <library_images>
     <image id="InteriorDesignRugStarryNight001_COL_VAR1_3K_jpg_001" name="InteriorDesignRugStarryNight001_COL_VAR1_3K_jpg_001">
-      <init_from>InteriorDesignRugStarryNight001_COL_VAR1_3K.jpg.001.jpg</init_from>
+      <init_from>../materials/textures/InteriorDesignRugStarryNight001_COL_VAR1_3K.jpg.001.jpg</init_from>
     </image>
     <image id="MetalCorrugatedIronSheet002_METALNESS_3K_METALNESS_jpg_002" name="MetalCorrugatedIronSheet002_METALNESS_3K_METALNESS_jpg_002">
-      <init_from>MetalCorrugatedIronSheet002_METALNESS_3K_METALNESS.jpg.002.jpg</init_from>
+      <init_from>../materials/textures/MetalCorrugatedIronSheet002_METALNESS_3K_METALNESS.jpg.002.jpg</init_from>
     </image>
     <image id="Tiles05_COL_VAR1_3K_jpg_001" name="Tiles05_COL_VAR1_3K_jpg_001">
-      <init_from>Tiles05_COL_VAR1_3K.jpg.001.jpg</init_from>
+      <init_from>../materials/textures/Tiles05_COL_VAR1_3K.jpg.001.jpg</init_from>
     </image>
     <image id="TilesRectangularMirrorGray001_COL_3K_jpg_001" name="TilesRectangularMirrorGray001_COL_3K_jpg_001">
-      <init_from>TilesRectangularMirrorGray001_COL_3K.jpg.001.jpg</init_from>
+      <init_from>../materials/textures/TilesRectangularMirrorGray001_COL_3K.jpg.001.jpg</init_from>
     </image>
     <image id="WoodFlooring044_COL_3K_jpg_001" name="WoodFlooring044_COL_3K_jpg_001">
-      <init_from>WoodFlooring044_COL_3K.jpg.001.jpg</init_from>
+      <init_from>../materials/textures/WoodFlooring044_COL_3K.jpg.001.jpg</init_from>
     </image>
     <image id="cardboard_jpg" name="cardboard_jpg">
-      <init_from>cardboard.jpg</init_from>
+      <init_from>../materials/textures/cardboard.jpg</init_from>
     </image>
     <image id="cp_walls_jpg" name="cp_walls_jpg">
-      <init_from>cp_walls.jpg</init_from>
+      <init_from>../materials/textures/cp_walls.jpg</init_from>
     </image>
     <image id="whiteboard_jpg" name="whiteboard_jpg">
-      <init_from>whiteboard.jpg</init_from>
+      <init_from>../materials/textures/whiteboard.jpg</init_from>
     </image>
   </library_images>
   <library_materials>

@@ -11,12 +11,7 @@
           </mesh>
         </geometry>
 	<material>
-          <script>
-            <uri>model://table_conference_3/materials/scripts</uri>
-            <uri>model://table_conference_3/materials/textures</uri>
-            <name>table_conf_3</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>
@@ -77,12 +72,7 @@
           </mesh>
         </geometry>
        	<material>
-          <script>
-            <uri>model://table_conference_3/materials/scripts</uri>
-            <uri>model://table_conference_3/materials/textures</uri>
-            <name>table_conf_3</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>
@@ -109,12 +99,7 @@
           </mesh>
         </geometry>
         	<material>
-          <script>
-            <uri>model://table_conference_3/materials/scripts</uri>
-            <uri>model://table_conference_3/materials/textures</uri>
-            <name>table_conf_3</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

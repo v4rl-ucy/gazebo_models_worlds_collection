@@ -43,11 +43,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>
@@ -126,11 +122,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/Blue</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>
@@ -192,11 +184,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>
@@ -258,11 +246,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/Blue</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>
@@ -324,11 +308,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>

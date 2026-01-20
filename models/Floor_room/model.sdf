@@ -17,12 +17,7 @@
           </box>
         </geometry>
            <material>
-          <script>
-            <uri>model://Floor_room/materials/scripts</uri>
-            <uri>model://Floor_room/materials/textures</uri>
-            <name>floor_room</name>
-          </script>
-        </material>
+</material>
       </visual>
      </link>
     <static>1</static>

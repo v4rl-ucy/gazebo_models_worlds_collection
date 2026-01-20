@@ -14,12 +14,7 @@
         </geometry>
 
 	<material>
-          <script>
-            <uri>model://book_4/materials/scripts</uri>
-            <uri>model://book_4/materials/textures</uri>
-            <name>book_4</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>0</cast_shadows>
         <transparency>0</transparency>
       </visual>

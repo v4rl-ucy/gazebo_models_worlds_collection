@@ -12,7 +12,7 @@
   </asset>
   <library_images>
     <image id="EM_png" name="EM_png">
-      <init_from>EM.png</init_from>
+      <init_from>../materials/textures/EM.png</init_from>
     </image>
   </library_images>
   <library_effects>

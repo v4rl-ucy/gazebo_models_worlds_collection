@@ -22,12 +22,7 @@
           </shader>
         </material-->
   	 <material>
-          <script>
-            <uri>model://book_orange/materials/scripts</uri>
-            <uri>model://book_orange/materials/textures</uri>
-            <name>book_o</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

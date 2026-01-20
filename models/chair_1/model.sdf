@@ -12,12 +12,7 @@
           </mesh>
         </geometry>
       <material>
-          <script>
-            <uri>model://chair_1/materials/scripts</uri>
-            <uri>model://chair_1/materials/textures</uri>
-            <name>chair_1_frame</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>
@@ -44,12 +39,7 @@
           </mesh>
         </geometry>
           <material>
-          <script>
-            <uri>model://chair_1/materials/scripts</uri>
-            <uri>model://chair_1/materials/textures</uri>
-            <name>chair_1_cushion</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

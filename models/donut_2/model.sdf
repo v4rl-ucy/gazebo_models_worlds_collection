@@ -13,11 +13,7 @@
         </geometry>
         <material>
           <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0.764 0.576 0.07 1</ambient>
+<ambient>0.764 0.576 0.07 1</ambient>
           <diffuse>0.764 0.576 0.07 1</diffuse>
           <specular>0.01 0.01 0.01 1</specular>
           <emissive>0 0 0 1</emissive>

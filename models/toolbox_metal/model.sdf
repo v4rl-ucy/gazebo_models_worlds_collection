@@ -20,12 +20,7 @@
 	  </mesh>
 	  </geometry>
 <material>
-          <script>
-            <uri>model://toolbox_metal/materials/scripts</uri>
-            <uri>model://toolbox_metal/materials/textures</uri>
-            <name>toolbox_red</name>
-          </script>
-        </material>
+</material>
 	</visual>
     </link>
 <static>1</static>

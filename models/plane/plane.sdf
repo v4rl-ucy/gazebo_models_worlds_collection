@@ -43,11 +43,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>__default__</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>
@@ -126,11 +122,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/Blue</name>
-            <uri>__default__</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>

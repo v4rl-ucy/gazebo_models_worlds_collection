@@ -18,11 +18,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/BlueTransparent</name>
-          </script>
-        </material>
+</material>
       </visual>
       <velocity_decay>
         <linear>0</linear>
@@ -47,11 +43,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-        </material>
+</material>
       </visual>
       <velocity_decay>
         <linear>0</linear>
@@ -76,11 +68,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-        </material>
+</material>
       </visual>
       <velocity_decay>
         <linear>0</linear>
@@ -105,11 +93,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-        </material>
+</material>
       </visual>
       <velocity_decay>
         <linear>0</linear>
@@ -134,11 +118,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-        </material>
+</material>
       </visual>
       <velocity_decay>
         <linear>0</linear>
@@ -163,11 +143,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-        </material>
+</material>
       </visual>
       <velocity_decay>
         <linear>0</linear>
@@ -192,11 +168,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-        </material>
+</material>
       </visual>
       <velocity_decay>
         <linear>0</linear>
@@ -221,11 +193,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-        </material>
+</material>
       </visual>
       <velocity_decay>
         <linear>0</linear>
@@ -250,11 +218,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-        </material>
+</material>
       </visual>
       <velocity_decay>
         <linear>0</linear>
@@ -279,11 +243,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-        </material>
+</material>
       </visual>
       <velocity_decay>
         <linear>0</linear>
@@ -308,11 +268,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-        </material>
+</material>
       </visual>
       <velocity_decay>
         <linear>0</linear>

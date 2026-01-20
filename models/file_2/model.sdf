@@ -42,12 +42,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <uri>model://file_2/materials/scripts</uri>
-            <uri>model://file_2/materials/textures</uri>
-            <name>file_2_metal</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

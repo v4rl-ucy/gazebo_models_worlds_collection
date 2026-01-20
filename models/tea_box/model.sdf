@@ -10,12 +10,7 @@
           </box>
         </geometry>
              <material>
-          <script>
-            <uri>model://tea_box/materials/scripts</uri>
-            <uri>model://tea_box/materials/textures</uri>
-            <name>tea_pat</name>
-          </script>
-        </material>
+</material>
       
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>

@@ -43,11 +43,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>__default__</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <visual name='left_motor_column'>
         <pose>0 0.35 0.01 0 0 0</pose>
@@ -57,11 +53,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>__default__</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <visual name='right_motor_column'>
         <pose>0 -0.35 0.01 0 0 0</pose>
@@ -71,11 +63,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>__default__</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <visual name='m0'>
         <pose>-0.35 0.35 0.045 0 0 0</pose>
@@ -86,11 +74,7 @@
           </cylinder>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>__default__</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <visual name='m1'>
         <pose>-0.35 -0.35 0.045 0 0 0</pose>
@@ -101,11 +85,7 @@
           </cylinder>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>__default__</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <visual name='m2'>
         <pose>0.35 -0.35 0.045 0 0 0</pose>
@@ -116,11 +96,7 @@
           </cylinder>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>__default__</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <visual name='m3'>
         <pose>0.35 0.35 0.045 0 0 0</pose>
@@ -131,11 +107,7 @@
           </cylinder>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>__default__</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>
@@ -214,11 +186,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/Blue</name>
-            <uri>__default__</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>
@@ -280,11 +248,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>__default__</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>
@@ -346,11 +310,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>__default__</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>
@@ -412,11 +372,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>__default__</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>
@@ -479,11 +435,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/Blue</name>
-            <uri>__default__</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>
@@ -528,11 +480,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/Blue</name>
-            <uri>__default__</uri>
-          </script>
-        </material>
+</material>
       </visual>
     </link>
     <link name="right_elevon">
@@ -557,11 +505,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/Blue</name>
-            <uri>__default__</uri>
-          </script>
-        </material>
+</material>
       </visual>
     </link>
     <link name="elevator">

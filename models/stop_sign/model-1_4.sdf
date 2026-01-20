@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<sdf version="1.4">
+  <model name="Stop Sign">
+    <link name="link">
+      <collision name="collision">
+        <geometry>
+          <mesh>
+            <uri>model://stop_sign/meshes/stop_sign.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://stop_sign/meshes/stop_sign.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+</material>
+      </visual>
+    </link>
+  </model>
+</sdf>

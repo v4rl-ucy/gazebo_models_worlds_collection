@@ -12,11 +12,7 @@
         </geometry>
         <material>
           <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0.345 0.258 0 1</ambient>
+<ambient>0.345 0.258 0 1</ambient>
           <diffuse>0.345 0.258 0 1</diffuse>
           <specular>0.01 0.01 0.01 1</specular>
           <emissive>0 0 0 1</emissive>
@@ -47,11 +43,7 @@
         </geometry>
         <material>
           <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>1 1 1 1</ambient>
+<ambient>1 1 1 1</ambient>
           <diffuse>0.9 0.9 0.9 1</diffuse>
           <specular>0.01 0.01 0.01 1</specular>
           <emissive>0 0 0 1</emissive>
@@ -82,11 +74,7 @@
         </geometry>
         <material>
           <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0.9 0 0 1</ambient>
+<ambient>0.9 0 0 1</ambient>
           <diffuse>0.9 0 0 1</diffuse>
           <specular>0.01 0.01 0.01 1</specular>
           <emissive>0 0 0 1</emissive>
@@ -116,12 +104,7 @@
           </mesh>
         </geometry>
        <material>
-          <script>
-            <uri>model://human_female_1/materials/scripts</uri>
-            <uri>model://human_female_1/materials/textures</uri>
-            <name>skin_1</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>
@@ -148,11 +131,7 @@
         </geometry>
         <material>
           <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0.95 0.95 0.95 1</ambient>
+<ambient>0.95 0.95 0.95 1</ambient>
           <diffuse>0.95 0.95 0.951 1</diffuse>
           <specular>0.01 0.01 0.01 1</specular>
           <emissive>0 0 0 1</emissive>
@@ -182,12 +161,7 @@
           </mesh>
         </geometry>
                <material>
-          <script>
-            <uri>model://human_female_1/materials/scripts</uri>
-            <uri>model://human_female_1/materials/textures</uri>
-            <name>hair_1</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>
@@ -214,11 +188,7 @@
         </geometry>
         <material>
           <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0.1 0.1 0.1 1</ambient>
+<ambient>0.1 0.1 0.1 1</ambient>
           <diffuse>0.1 0.1 0.1 1</diffuse>
           <specular>0.01 0.01 0.01 1</specular>
           <emissive>0 0 0 1</emissive>
@@ -248,12 +218,7 @@
           </mesh>
         </geometry>
            <material>
-          <script>
-            <uri>model://human_female_1/materials/scripts</uri>
-            <uri>model://human_female_1/materials/textures</uri>
-            <name>hair_1</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>
@@ -280,11 +245,7 @@
         </geometry>
         <material>
           <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0.215 0.694 0.870 1</ambient>
+<ambient>0.215 0.694 0.870 1</ambient>
           <diffuse>0.215 0.694 0.870 1</diffuse>
           <specular>0.01 0.01 0.01 1</specular>
           <emissive>0 0 0 1</emissive>
@@ -315,11 +276,7 @@
         </geometry>
         <material>
           <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0.870 0.215 0.415 1</ambient>
+<ambient>0.870 0.215 0.415 1</ambient>
           <diffuse>0.870 0.215 0.415 1</diffuse>
           <specular>0.01 0.01 0.01 1</specular>
           <emissive>0 0 0 1</emissive>
@@ -350,11 +307,7 @@
         </geometry>
         <material>
           <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0.870 0.860 0.870 1</ambient>
+<ambient>0.870 0.860 0.870 1</ambient>
           <diffuse>0.870 0.860 0.870 1</diffuse>
           <specular>0.01 0.01 0.01 1</specular>
           <emissive>0 0 0 1</emissive>
@@ -385,11 +338,7 @@
         </geometry>
         <material>
           <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0 0 0 1</ambient>
+<ambient>0 0 0 1</ambient>
           <diffuse>0 0 0 1</diffuse>
           <specular>0.01 0.01 0.01 1</specular>
           <emissive>0 0 0 1</emissive>
@@ -420,11 +369,7 @@
         </geometry>
         <material>
           <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0.9 0 0 1</ambient>
+<ambient>0.9 0 0 1</ambient>
           <diffuse>0 0.9 0 1</diffuse>
           <specular>0.01 0.01 0.01 1</specular>
           <emissive>0 0 0 1</emissive>

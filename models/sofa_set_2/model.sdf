@@ -12,12 +12,7 @@
           </mesh>
         </geometry>
       <material>
-          <script>
-            <uri>model://sofa_set_2/materials/scripts</uri>
-            <uri>model://sofa_set_2/materials/textures</uri>
-            <name>sofa_set_2</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>
@@ -44,12 +39,7 @@
           </mesh>
         </geometry>
        <material>
-          <script>
-            <uri>model://sofa_set_2/materials/scripts</uri>
-            <uri>model://sofa_set_2/materials/textures</uri>
-            <name>sofa_set_2</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

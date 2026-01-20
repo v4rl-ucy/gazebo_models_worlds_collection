@@ -21,12 +21,7 @@
           </shader>
         </material-->
         <material>
-          <script>
-            <uri>model://desk_brown/materials/scripts</uri>
-            <uri>model://desk_brown/materials/textures</uri>
-            <name>desk_brown</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

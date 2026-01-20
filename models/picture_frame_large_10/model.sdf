@@ -22,12 +22,7 @@
           </shader>
         </material-->
 	 <material>
-          <script>
-            <uri>model://picture_frame_large_10/materials/scripts</uri>
-            <uri>model://picture_frame_large_10/materials/textures</uri>
-            <name>frame_text</name>
-          </script>
-        </material>
+</material>
   
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
@@ -68,12 +63,7 @@
           </shader>
         </material-->
 	 <material>
-          <script>
-            <uri>model://picture_frame_large_10/materials/scripts</uri>
-            <uri>model://picture_frame_large_10/materials/textures</uri>
-            <name>pic_frame_large_10</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

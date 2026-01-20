@@ -12,12 +12,7 @@
             </mesh>
           </geometry>
           <material>
-            <script>
-              <uri>model://door_3d/materials/scripts</uri>
-              <uri>model://door_3d/materials/textures</uri>
-              <name>door_3d</name>
-            </script>
-          </material>
+</material>
           <cast_shadows>1</cast_shadows>
           <transparency>0</transparency>
         </visual>
@@ -43,12 +38,7 @@
             </mesh>
           </geometry>
           <material>
-            <script>
-              <uri>model://door_3d/materials/scripts</uri>
-              <uri>model://door_3d/materials/textures</uri>
-              <name>door_handle</name>
-            </script>
-          </material>
+</material>
           <cast_shadows>1</cast_shadows>
           <transparency>0</transparency>
         </visual>
@@ -80,12 +70,7 @@
             </box>
           </geometry>
          	<material>
-          <script>
-            <uri>model://office_small/materials/scripts</uri>
-            <uri>model://office_small/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         </visual>
         <collision name='Wall_2_Collision_0'>
           <geometry>
@@ -103,12 +88,7 @@
             </box>
           </geometry>
              	<material>
-          <script>
-            <uri>model://office_small/materials/scripts</uri>
-            <uri>model://office_small/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         </visual>
         <collision name='Wall_2_Collision_1'>
           <geometry>
@@ -126,12 +106,7 @@
             </box>
           </geometry>
              	<material>
-          <script>
-            <uri>model://office_small/materials/scripts</uri>
-            <uri>model://office_small/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         </visual>
         <collision name='Wall_2_Collision_2'>
           <geometry>
@@ -152,12 +127,7 @@
             </box>
           </geometry>
              	<material>
-          <script>
-            <uri>model://office_small/materials/scripts</uri>
-            <uri>model://office_small/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         </visual>
         <collision name='Wall_3_Collision_0'>
           <geometry>
@@ -175,12 +145,7 @@
             </box>
           </geometry>
               	<material>
-          <script>
-            <uri>model://office_small/materials/scripts</uri>
-            <uri>model://office_small/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         </visual>
         <collision name='Wall_3_Collision_1'>
           <geometry>
@@ -198,12 +163,7 @@
             </box>
           </geometry>
             	<material>
-          <script>
-            <uri>model://office_small/materials/scripts</uri>
-            <uri>model://office_small/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         </visual>
         <collision name='Wall_3_Collision_2'>
           <geometry>
@@ -221,12 +181,7 @@
             </box>
           </geometry>
              	<material>
-          <script>
-            <uri>model://office_small/materials/scripts</uri>
-            <uri>model://office_small/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         </visual>
         <collision name='Wall_3_Collision_3'>
           <geometry>
@@ -247,12 +202,7 @@
             </box>
           </geometry>
              	<material>
-          <script>
-            <uri>model://office_small/materials/scripts</uri>
-            <uri>model://office_small/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         </visual>
         <collision name='Wall_4_Collision_0'>
           <geometry>
@@ -270,12 +220,7 @@
             </box>
           </geometry>
              	<material>
-          <script>
-            <uri>model://office_small/materials/scripts</uri>
-            <uri>model://office_small/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         </visual>
         <collision name='Wall_4_Collision_1'>
           <geometry>
@@ -293,12 +238,7 @@
             </box>
           </geometry>
              	<material>
-          <script>
-            <uri>model://office_small/materials/scripts</uri>
-            <uri>model://office_small/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         </visual>
         <collision name='Wall_4_Collision_2'>
           <geometry>
@@ -316,12 +256,7 @@
             </box>
           </geometry>
              	<material>
-          <script>
-            <uri>model://office_small/materials/scripts</uri>
-            <uri>model://office_small/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         </visual>
         <collision name='Wall_4_Collision_3'>
           <geometry>
@@ -342,12 +277,7 @@
             </box>
           </geometry>
              	<material>
-          <script>
-            <uri>model://office_small/materials/scripts</uri>
-            <uri>model://office_small/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         </visual>
         <collision name='Wall_5_Collision_0'>
           <geometry>
@@ -365,12 +295,7 @@
             </box>
           </geometry>
               	<material>
-          <script>
-            <uri>model://office_small/materials/scripts</uri>
-            <uri>model://office_small/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         </visual>
         <collision name='Wall_5_Collision_1'>
           <geometry>
@@ -388,12 +313,7 @@
             </box>
           </geometry>
              	<material>
-          <script>
-            <uri>model://office_small/materials/scripts</uri>
-            <uri>model://office_small/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         </visual>
         <collision name='Wall_5_Collision_2'>
           <geometry>
@@ -411,12 +331,7 @@
             </box>
           </geometry>
              	<material>
-          <script>
-            <uri>model://office_small/materials/scripts</uri>
-            <uri>model://office_small/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         </visual>
         <collision name='Wall_5_Collision_3'>
           <geometry>
@@ -434,12 +349,7 @@
             </box>
           </geometry>
              	<material>
-          <script>
-            <uri>model://office_small/materials/scripts</uri>
-            <uri>model://office_small/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         </visual>
         <collision name='Wall_5_Collision_4'>
           <geometry>
@@ -457,12 +367,7 @@
             </box>
           </geometry>
             	<material>
-          <script>
-            <uri>model://office_small/materials/scripts</uri>
-            <uri>model://office_small/materials/textures</uri>
-            <name>wall_white</name>
-          </script>
-        </material>
+</material>
         </visual>
         <collision name='Wall_5_Collision_5'>
           <geometry>
@@ -628,12 +533,7 @@
 	</box>
         </geometry>
            <material>
-          <script>
-            <uri>model://office_small/materials/scripts</uri>
-            <uri>model://office_small/materials/textures</uri>
-            <name>floor</name>
-          </script>
-        </material>
+</material>
       </visual>
      </link>
     <static>1</static>

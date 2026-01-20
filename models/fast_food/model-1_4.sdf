@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<sdf version="1.4">
+  <model name="Fast Food">
+    <static>true</static>
+    <link name="link">
+      <pose>0 0 1.57965648 0 0 0</pose>
+      <collision name="collision">
+        <geometry>
+          <mesh>
+            <uri>model://fast_food/meshes/fast_food.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://fast_food/meshes/fast_food.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+<shader type="normal_map_object_space">
+            <normal_map>FastFood_Normal.png</normal_map>
+          </shader>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

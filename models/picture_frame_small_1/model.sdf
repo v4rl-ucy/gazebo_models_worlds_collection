@@ -50,12 +50,7 @@
           <emissive>0 0 0 1</emissive>
         </material-->
 	<material>
-          <script>
-            <uri>model://picture_frame_small_1/materials/scripts</uri>
-            <uri>model://picture_frame_small_1/materials/textures</uri>
-            <name>pic_frame_small_1</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

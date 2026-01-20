@@ -12,12 +12,7 @@
           </mesh>
         </geometry>
      <material>
-          <script>
-            <uri>model://coffee_table_set_1/materials/scripts</uri>
-            <uri>model://coffee_table_set_1/materials/textures</uri>
-            <name>coffee_table_set_1_frame</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>
@@ -43,12 +38,7 @@
           </box>
         </geometry>
             <material>
-          <script>
-            <uri>model://coffee_table_set_1/materials/scripts</uri>
-            <uri>model://coffee_table_set_1/materials/textures</uri>
-            <name>coffee_table_set_1_surf</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>
@@ -73,12 +63,7 @@
           </box>
         </geometry>
                    <material>
-          <script>
-            <uri>model://coffee_table_set_1/materials/scripts</uri>
-            <uri>model://coffee_table_set_1/materials/textures</uri>
-            <name>coffee_table_set_1_surf</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

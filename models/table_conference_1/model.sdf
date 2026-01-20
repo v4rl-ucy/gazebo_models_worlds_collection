@@ -10,12 +10,7 @@
           </mesh>
         </geometry>
 	<material>
-          <script>
-            <uri>model://table_conference_1/materials/scripts</uri>
-            <uri>model://table_conference_1/materials/textures</uri>
-            <name>table_conf_1</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

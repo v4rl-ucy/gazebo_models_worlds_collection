@@ -14,12 +14,7 @@
         </geometry>
 
      <!--material>
-          <script>
-            <uri>model://vase_violet/materials/scripts</uri>
-            <uri>model://vase_violet/materials/textures</uri>
-            <name>vase_pattern4</name>
-          </script>
-        </material-->
+</material-->
         <material>
           <lighting>1</lighting>
           <ambient>0.788 0.525 0.972 1</ambient>

@@ -46,11 +46,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <!--
       <visual name='rotor_0_prop_guard_jybhz'>
@@ -62,11 +58,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <visual name='rotor_1_prop_guard_jybhz'>
         <pose frame=''>0 0 0 0 0 -1.0471975512</pose>
@@ -77,11 +69,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <visual name='rotor_2_prop_guard_jybhz'>
         <pose frame=''>0 0 0 0 0 -2.09439510239</pose>
@@ -92,11 +80,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <visual name='rotor_3_prop_guard_jybhz'>
         <pose frame=''>0 0 0 0 0 2.09439510239</pose>
@@ -107,11 +91,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <visual name='rotor_4_prop_guard_jybhz'>
         <pose frame=''>0 0 0 0 0 1.0471975512</pose>
@@ -122,11 +102,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <visual name='rotor_5_prop_guard_jybhz'>
         <pose frame=''>0 0 0 0 0 0</pose>
@@ -137,11 +113,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       -->
       <gravity>1</gravity>
@@ -172,11 +144,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
     </link>
     <joint name='cgo3_mount_joint' type='revolute'>
@@ -226,11 +194,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
     </link>
     <joint name='cgo3_vertical_arm_joint' type='revolute'>
@@ -288,11 +252,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
     </link>
     <joint name='cgo3_horizontal_arm_joint' type='revolute'>
@@ -374,11 +334,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <sensor name="camera_imu" type="imu">
         <always_on>1</always_on>
@@ -534,11 +490,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
     </link>
     <joint name='left_leg_joint' type='revolute'>
@@ -641,11 +593,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
     </link>
     <joint name='right_leg_joint' type='revolute'>
@@ -747,11 +695,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/Blue</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>
@@ -819,11 +763,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/Blue</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>
@@ -891,11 +831,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>
@@ -963,11 +899,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>
@@ -1036,11 +968,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/Blue</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>
@@ -1108,11 +1036,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/DarkGrey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <gravity>1</gravity>
       <velocity_decay/>

@@ -12,7 +12,7 @@
   </asset>
   <library_images>
     <image id="fetch_logo_white_background_png" name="fetch_logo_white_background_png">
-      <init_from>fetch_logo_white_background.png</init_from>
+      <init_from>../materials/textures/fetch_logo_white_background.png</init_from>
     </image>
   </library_images>
   <library_effects>

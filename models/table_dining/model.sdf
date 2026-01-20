@@ -22,12 +22,7 @@
           </shader>
         </material-->
         <material>
-          <script>
-            <uri>model://table_dining/materials/scripts</uri>
-            <uri>model://table_dining/materials/textures</uri>
-            <name>dining_table</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

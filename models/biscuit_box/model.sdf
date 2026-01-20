@@ -39,12 +39,7 @@
           </box>
         </geometry>
              <material>
-          <script>
-            <uri>model://biscuit_box/materials/scripts</uri>
-            <uri>model://biscuit_box/materials/textures</uri>
-            <name>biscuit_pat</name>
-          </script>
-        </material>
+</material>
       
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>

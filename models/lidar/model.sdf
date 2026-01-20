@@ -19,8 +19,7 @@
           <cylinder><radius>0.006</radius><length>0.05</length></cylinder>
         </geometry>
         <material>
-          <script>Gazebo/Black</script>
-        </material>
+</material>
       </visual>
       <sensor name="laser" type="ray">
         <pose>0 0 0 0 -1.570896 0</pose>

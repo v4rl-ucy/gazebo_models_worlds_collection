@@ -12,11 +12,7 @@
         </geometry>
         <material>
           <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0 0 0 1</ambient>
+<ambient>0 0 0 1</ambient>
           <diffuse>0.1 0.1 0.1 1</diffuse>
           <specular>0.01 0.01 0.01 1</specular>
           <emissive>0 0 0 1</emissive>
@@ -48,11 +44,7 @@
         </geometry>
         <material>
           <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0 0 0 1</ambient>
+<ambient>0 0 0 1</ambient>
           <diffuse>0.1 0.1 0.1 1</diffuse>
           <specular>0.01 0.01 0.01 1</specular>
           <emissive>0 0 0 1</emissive>
@@ -85,11 +77,7 @@
         </geometry>
         <material>
           <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0.2 0.2 0.2 1</ambient>
+<ambient>0.2 0.2 0.2 1</ambient>
           <diffuse>0.2 0.2 0.2 1</diffuse>
           <specular>0.01 0.01 0.01 1</specular>
           <emissive>0 0 0 1</emissive>
@@ -122,11 +110,7 @@
         </geometry>
         <material>
           <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>1 1 1 1</ambient>
+<ambient>1 1 1 1</ambient>
           <diffuse>1 1 1 1</diffuse>
           <specular>0.01 0.01 0.01 1</specular>
           <emissive>0 0 0 1</emissive>
@@ -157,12 +141,7 @@
           </mesh>
         </geometry>
             	<material>
-          <script>
-            <uri>model://laptop_pc_2/materials/scripts</uri>
-            <uri>model://laptop_pc_2/materials/textures</uri>
-            <name>laptop_pc_lines</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>
@@ -194,12 +173,7 @@
 	
         </geometry>
           <material>
-          <script>
-            <uri>model://laptop_pc_2/materials/scripts</uri>
-            <uri>model://laptop_pc_2/materials/textures</uri>
-            <name>laptop_pc_screen_2</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>
@@ -225,12 +199,7 @@
           </mesh>
         </geometry>
          <material>
-          <script>
-            <uri>model://laptop_pc_2/materials/scripts</uri>
-            <uri>model://laptop_pc_2/materials/textures</uri>
-            <name>laptop_pc_silver</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

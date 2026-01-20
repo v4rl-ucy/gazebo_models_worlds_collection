@@ -9,12 +9,7 @@
           </box>
         </geometry>
        	<material>
-          <script>
-            <uri>model://newspaper_3/materials/scripts</uri>
-            <uri>model://newspaper_3/materials/textures</uri>
-            <name>newspaper_3</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

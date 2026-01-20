@@ -43,12 +43,7 @@
           </mesh>
         </geometry>
              <material>
-          <script>
-            <uri>model://camera_fujica/materials/scripts</uri>
-            <uri>model://camera_fujica/materials/textures</uri>
-            <name>camera_front</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>
@@ -106,12 +101,7 @@
           </mesh>
         </geometry>
                 <material>
-          <script>
-            <uri>model://camera_fujica/materials/scripts</uri>
-            <uri>model://camera_fujica/materials/textures</uri>
-            <name>camera_silver</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

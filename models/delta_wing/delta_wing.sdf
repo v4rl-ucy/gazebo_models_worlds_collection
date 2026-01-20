@@ -72,11 +72,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <name>Gazebo/$(arg visual_material)</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
+</material>
       </visual>
       <sensor name="camera" type="camera">
         <pose>0 6 0.0 0 0.0 -1.5707</pose>
@@ -185,11 +181,7 @@
           </cylinder>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/uctf.material</uri>
-            <name>Uctf/LightGrayTransparent</name>
-          </script>
-        </material>
+</material>
       </visual>
     </link>
     <joint name="pusher_joint" type="revolute">

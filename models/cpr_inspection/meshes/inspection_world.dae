@@ -149,19 +149,19 @@
   </library_effects>
   <library_images>
     <image id="ConcreteWall001_COL_VAR1_3K_jpg" name="ConcreteWall001_COL_VAR1_3K_jpg">
-      <init_from>ConcreteWall001_COL_VAR1_3K.jpg</init_from>
+      <init_from>../materials/textures/ConcreteWall001_COL_VAR1_3K.jpg</init_from>
     </image>
     <image id="InspectionBakeLarge" name="InspectionBakeLarge">
-      <init_from>InspectionBakeLarge.jpg</init_from>
+      <init_from>../materials/textures/InspectionBakeLarge.jpg</init_from>
     </image>
     <image id="MetalSpottyDiscoloration001_COL_3K_METALNESS_jpg" name="MetalSpottyDiscoloration001_COL_3K_METALNESS_jpg">
-      <init_from>MetalSpottyDiscoloration001_COL_3K_METALNESS.jpg</init_from>
+      <init_from>../materials/textures/MetalSpottyDiscoloration001_COL_3K_METALNESS.jpg</init_from>
     </image>
     <image id="SolarPanelsPolycrystallineTypeBFramedClean001_COL_3K_jpg" name="SolarPanelsPolycrystallineTypeBFramedClean001_COL_3K_jpg">
-      <init_from>SolarPanelsPolycrystallineTypeBFramedClean001_COL_3K.jpg</init_from>
+      <init_from>../materials/textures/SolarPanelsPolycrystallineTypeBFramedClean001_COL_3K.jpg</init_from>
     </image>
     <image id="WoodPlanksWorn33_COL_VAR1_3K_jpg" name="WoodPlanksWorn33_COL_VAR1_3K_jpg">
-      <init_from>WoodPlanksWorn33_COL_VAR1_3K.jpg</init_from>
+      <init_from>../materials/textures/WoodPlanksWorn33_COL_VAR1_3K.jpg</init_from>
     </image>
   </library_images>
   <library_materials>

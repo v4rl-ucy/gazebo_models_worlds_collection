@@ -12,12 +12,7 @@
           </mesh>
         </geometry>
        	 <material>
-          <script>
-            <uri>model://bookshelf_large/materials/scripts</uri>
-            <uri>model://bookshelf_large/materials/textures</uri>
-            <name>bookshelf</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

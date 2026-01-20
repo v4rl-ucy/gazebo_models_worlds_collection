@@ -31,12 +31,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_1'>
@@ -50,12 +45,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_2'>
@@ -69,12 +59,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_3'>
@@ -88,12 +73,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_4'>
@@ -107,12 +87,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_5'>
@@ -126,12 +101,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_6'>
@@ -145,12 +115,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_7'>
@@ -164,12 +129,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_8'>
@@ -183,12 +143,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_9'>
@@ -202,12 +157,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_10'>
@@ -221,12 +171,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_11'>
@@ -240,12 +185,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_12'>
@@ -259,12 +199,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_13'>
@@ -278,12 +213,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_14'>
@@ -297,12 +227,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_15'>
@@ -316,12 +241,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_16'>
@@ -335,12 +255,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_17'>
@@ -354,12 +269,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_18'>
@@ -373,12 +283,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_19'>
@@ -392,12 +297,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_20'>
@@ -411,12 +311,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_21'>
@@ -430,12 +325,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_22'>
@@ -449,12 +339,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_23'>
@@ -468,12 +353,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_24'>
@@ -487,12 +367,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_25'>
@@ -506,12 +381,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_26'>
@@ -525,12 +395,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_27'>
@@ -544,12 +409,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_28'>
@@ -563,12 +423,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_29'>
@@ -582,12 +437,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_30'>
@@ -601,12 +451,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_31'>
@@ -620,12 +465,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_32'>
@@ -639,12 +479,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_33'>
@@ -658,12 +493,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_34'>
@@ -677,12 +507,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_35'>
@@ -696,12 +521,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_36'>
@@ -715,12 +535,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_37'>
@@ -734,12 +549,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_38'>
@@ -753,12 +563,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_39'>
@@ -772,12 +577,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_40'>
@@ -791,12 +591,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_41'>
@@ -810,12 +605,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_42'>
@@ -829,12 +619,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_43'>
@@ -848,12 +633,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_44'>
@@ -867,12 +647,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_45'>
@@ -886,12 +661,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_46'>
@@ -905,12 +675,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_47'>
@@ -924,12 +689,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_48'>
@@ -943,12 +703,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_49'>
@@ -962,12 +717,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_50'>
@@ -981,12 +731,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_51'>
@@ -1000,12 +745,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_52'>
@@ -1019,12 +759,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_53'>
@@ -1038,12 +773,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_54'>
@@ -1057,12 +787,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_55'>
@@ -1076,12 +801,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_56'>
@@ -1095,12 +815,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_57'>
@@ -1114,12 +829,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_58'>
@@ -1133,12 +843,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_59'>
@@ -1152,12 +857,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_60'>
@@ -1171,12 +871,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_61'>
@@ -1190,12 +885,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_62'>
@@ -1209,12 +899,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_63'>
@@ -1228,12 +913,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_63a'>
@@ -1247,12 +927,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_64'>
@@ -1266,12 +941,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_65'>
@@ -1285,12 +955,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_66'>
@@ -1304,12 +969,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_67'>
@@ -1323,12 +983,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_68'>
@@ -1342,12 +997,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_69'>
@@ -1361,12 +1011,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_70'>
@@ -1380,12 +1025,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_71'>
@@ -1399,12 +1039,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_72'>
@@ -1418,12 +1053,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_72a'>
@@ -1437,12 +1067,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
 
@@ -1457,12 +1082,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_74'>
@@ -1476,12 +1096,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_75'>
@@ -1495,12 +1110,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_76'>
@@ -1514,12 +1124,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_77'>
@@ -1533,12 +1138,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_78'>
@@ -1552,12 +1152,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_79'>
@@ -1571,12 +1166,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_80'>
@@ -1590,12 +1180,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_81'>
@@ -1609,12 +1194,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_82'>
@@ -1628,12 +1208,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_83'>
@@ -1647,12 +1222,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_84'>
@@ -1666,12 +1236,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_85'>
@@ -1685,12 +1250,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
 
       <visual name='visual_86'>
@@ -1704,12 +1264,7 @@
           </plane>
         </geometry>
         <material>
-          <script>
-            <uri>model://grass_plane/materials/scripts</uri>
-            <uri>model://grass_plane/materials/textures</uri>
-            <name>vrc/grass</name>
-          </script>
-        </material>
+</material>
       </visual>
     </link>
   </model>

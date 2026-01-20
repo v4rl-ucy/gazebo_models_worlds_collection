@@ -257,31 +257,31 @@
   </library_effects>
   <library_images>
     <image id="Bricks01_COL_VAR1_3K_jpg_002" name="Bricks01_COL_VAR1_3K_jpg_002">
-      <init_from>Bricks01_COL_VAR1_3K.jpg.002.jpg</init_from>
+      <init_from>../materials/textures/Bricks01_COL_VAR1_3K.jpg.002.jpg</init_from>
     </image>
     <image id="ConcreteWall001_COL_VAR1_3K_jpg_002" name="ConcreteWall001_COL_VAR1_3K_jpg_002">
-      <init_from>ConcreteWall001_COL_VAR1_3K.jpg.002.jpg</init_from>
+      <init_from>../materials/textures/ConcreteWall001_COL_VAR1_3K.jpg.002.jpg</init_from>
     </image>
     <image id="GroundClay002_COL_VAR1_3K_jpg_001" name="GroundClay002_COL_VAR1_3K_jpg_001">
-      <init_from>GroundClay002_COL_VAR1_3K.jpg.001.jpg</init_from>
+      <init_from>../materials/textures/GroundClay002_COL_VAR1_3K.jpg.001.jpg</init_from>
     </image>
     <image id="MetalCorrodedHeavy001_COL_3K_METALNESS_jpg_002" name="MetalCorrodedHeavy001_COL_3K_METALNESS_jpg_002">
-      <init_from>MetalCorrodedHeavy001_COL_3K_METALNESS.jpg.002.jpg</init_from>
+      <init_from>../materials/textures/MetalCorrodedHeavy001_COL_3K_METALNESS.jpg.002.jpg</init_from>
     </image>
     <image id="MetalCorrugatedIronSheet002_METALNESS_3K_METALNESS_jpg_002" name="MetalCorrugatedIronSheet002_METALNESS_3K_METALNESS_jpg_002">
-      <init_from>MetalCorrugatedIronSheet002_METALNESS_3K_METALNESS.jpg.002.jpg</init_from>
+      <init_from>../materials/textures/MetalCorrugatedIronSheet002_METALNESS_3K_METALNESS.jpg.002.jpg</init_from>
     </image>
     <image id="MetalSpottyDiscoloration001_COL_3K_METALNESS_jpg_002" name="MetalSpottyDiscoloration001_COL_3K_METALNESS_jpg_002">
-      <init_from>MetalSpottyDiscoloration001_COL_3K_METALNESS.jpg.002.jpg</init_from>
+      <init_from>../materials/textures/MetalSpottyDiscoloration001_COL_3K_METALNESS.jpg.002.jpg</init_from>
     </image>
     <image id="WoodFlooring061_COL_3K_jpg_001" name="WoodFlooring061_COL_3K_jpg_001">
-      <init_from>WoodFlooring061_COL_3K.jpg.001.jpg</init_from>
+      <init_from>../materials/textures/WoodFlooring061_COL_3K.jpg.001.jpg</init_from>
     </image>
     <image id="WoodFlooringMahoganyAfricanSanded001_COL_3K_jpg_001" name="WoodFlooringMahoganyAfricanSanded001_COL_3K_jpg_001">
-      <init_from>WoodFlooringMahoganyAfricanSanded001_COL_3K.jpg.001.jpg</init_from>
+      <init_from>../materials/textures/WoodFlooringMahoganyAfricanSanded001_COL_3K.jpg.001.jpg</init_from>
     </image>
     <image id="concrete_bag_jpg" name="concrete_bag_jpg">
-      <init_from>concrete_bag.jpg</init_from>
+      <init_from>../materials/textures/concrete_bag.jpg</init_from>
     </image>
   </library_images>
   <library_materials>

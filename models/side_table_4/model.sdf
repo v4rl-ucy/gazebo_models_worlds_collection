@@ -10,12 +10,7 @@
           </mesh>
         </geometry>
          	 <material>
-          <script>
-            <uri>model://side_table_4/materials/scripts</uri>
-            <uri>model://side_table_4/materials/textures</uri>
-            <name>side_table_4_body</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>
@@ -41,12 +36,7 @@
           </mesh>
         </geometry>
      	 <material>
-          <script>
-            <uri>model://side_table_4/materials/scripts</uri>
-            <uri>model://side_table_4/materials/textures</uri>
-            <name>silver</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

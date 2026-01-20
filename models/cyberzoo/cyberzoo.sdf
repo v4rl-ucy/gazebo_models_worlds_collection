@@ -32,11 +32,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <uri>model://cyberzoo/cyberzoo_poles</uri>
-            <name>Cyberzoo/Poles</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -86,11 +82,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <uri>model://cyberzoo/cyberzoo_lighting_glow</uri>
-            <name>Cyberzoo/Glow</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>0</layer>
         </meta>
@@ -117,11 +109,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <uri>model://cyberzoo/cyberzoo_net</uri>
-            <name>Cyberzoo/Net</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>1</layer>
         </meta>
@@ -146,11 +134,7 @@
           </mesh>
         </geometry>
         <material>
-          <script>
-            <uri>model://cyberzoo/cyberzoo_toolcart</uri>
-            <name>Cyberzoo/Toolcart</name>
-          </script>
-        </material>
+</material>
         <meta>
           <layer>2</layer>
         </meta>

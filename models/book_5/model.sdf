@@ -23,12 +23,7 @@
           </shader>
         </material-->
 	<material>
-          <script>
-            <uri>model://book_5/materials/scripts</uri>
-            <uri>model://book_5/materials/textures</uri>
-            <name>book_5</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

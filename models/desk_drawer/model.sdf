@@ -11,12 +11,7 @@
           </mesh>
         </geometry>
    <material>
-          <script>
-            <uri>model://desk_drawer/materials/scripts</uri>
-            <uri>model://desk_drawer/materials/textures</uri>
-            <name>desk_drawer</name>
-          </script>
-        </material>
+</material>
         <!--material>
           <lighting>1</lighting>
           <ambient>0.533 0.388 0.113 1</ambient>

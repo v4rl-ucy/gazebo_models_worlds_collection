@@ -12,12 +12,7 @@
           </mesh>
         </geometry>
            	<material>
-          <script>
-            <uri>model://wall_debris/materials/scripts</uri>
-            <uri>model://wall_debris/materials/textures</uri>
-            <name>wall</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

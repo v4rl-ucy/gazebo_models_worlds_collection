@@ -48,7 +48,7 @@
           </geometry>
           <material>
             <script>
-              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <uri>model://media/materials/scripts/gazebo.material</uri>
               <name>Gazebo/CeilingTiled</name>
             </script>
             <ambient>0.760784 0.662745 0.627451 1</ambient>

@@ -19,11 +19,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0 0 0 1</ambient>
+<ambient>0 0 0 1</ambient>
         </material>
       </visual>
       <pose frame=''>-0.0745 2.24856 0 0 0 0</pose>
@@ -45,11 +41,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0 0 0 1</ambient>
+<ambient>0 0 0 1</ambient>
         </material>
       </visual>
       <pose frame=''>3.12000 0.223500 0 0 0 -1.5708</pose>
@@ -71,11 +63,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0 0 0 1</ambient>
+<ambient>0 0 0 1</ambient>
         </material>
       </visual>
       <pose frame=''>-3.129500 -0.075000 0 0 0 -1.5708</pose>
@@ -97,11 +85,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0 0 0 1</ambient>
+<ambient>0 0 0 1</ambient>
         </material>
       </visual>
       <pose frame=''>-0.794000 -2.278500 0 0 -0 0</pose>
@@ -123,11 +107,7 @@
           </box>
         </geometry>
         <material>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <ambient>0 0 0 1</ambient>
+<ambient>0 0 0 1</ambient>
         </material>
       </visual>
       <pose frame=''>1.392000 -2.057440 0 0 -0 1.5708</pose>
@@ -162,12 +142,7 @@
           </box>
         </geometry>
            <material>
-          <script>
-            <uri>model://Workshop/materials/scripts</uri>
-            <uri>model://Workshop/materials/textures</uri>
-            <name>rubber</name>
-          </script>
-        </material>
+</material>
       </visual>
       <pose frame=''>-0.005116 -0.013556 0 0 -0 0</pose>
  <velocity_decay>

@@ -55,12 +55,7 @@
           </shader>
         </material-->
        <material>
-          <script>
-            <uri>model://tissue_box_3/materials/scripts</uri>
-            <uri>model://tissue_box_3/materials/textures</uri>
-            <name>mat3</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

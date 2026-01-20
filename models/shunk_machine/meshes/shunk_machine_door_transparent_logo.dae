@@ -12,7 +12,7 @@
   </asset>
   <library_images>
     <image id="SCHUNK_Typenschildlogo_RGB_png" name="SCHUNK_Typenschildlogo_RGB_png">
-      <init_from>SCHUNK_Typenschildlogo_RGB.png</init_from>
+      <init_from>../materials/textures/SCHUNK_Typenschildlogo_RGB.png</init_from>
     </image>
   </library_images>
   <library_effects>

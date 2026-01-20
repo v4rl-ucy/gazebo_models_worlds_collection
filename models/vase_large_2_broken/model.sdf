@@ -12,12 +12,7 @@
           </mesh>
         </geometry>
            <material>
-          <script>
-            <uri>model://vase_large_2_broken/materials/scripts</uri>
-            <uri>model://vase_large_2_broken/materials/textures</uri>
-            <name>vase_pattern2</name>
-          </script>
-        </material>
+</material>
         <cast_shadows>1</cast_shadows>
         <transparency>0</transparency>
       </visual>

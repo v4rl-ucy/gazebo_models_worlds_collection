@@ -19,12 +19,7 @@
           </mesh>
         </geometry>
         <!--<material>
-          <script>
-            <uri>model://shelves_2/materials/scripts</uri>
-            <uri>model://shelves_2/materials/textures</uri>
-            <name>Shelves_2/Diffuse</name>
-          </script>
-          <shader type="normal_map_object_space">
+<shader type="normal_map_object_space">
             <normal_map>Shelves_2_Normal.png</normal_map>
           </shader>
         </material>-->

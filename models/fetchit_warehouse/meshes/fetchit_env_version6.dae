@@ -12,22 +12,22 @@
   </asset>
   <library_images>
     <image id="rock1_JPG" name="rock1_JPG">
-      <init_from>rock1.JPG</init_from>
+      <init_from>../materials/textures/rock1.JPG</init_from>
     </image>
     <image id="white_png" name="white_png">
-      <init_from>white.png</init_from>
+      <init_from>../materials/textures/white.png</init_from>
     </image>
     <image id="box_labels_png" name="box_labels_png">
-      <init_from>box_labels.png</init_from>
+      <init_from>../materials/textures/box_labels.png</init_from>
     </image>
     <image id="fetchit_manipulation_challenge_logo_png" name="fetchit_manipulation_challenge_logo_png">
-      <init_from>fetchit_manipulation_challenge_logo.png</init_from>
+      <init_from>../materials/textures/fetchit_manipulation_challenge_logo.png</init_from>
     </image>
     <image id="icra2019-poster-image_png" name="icra2019-poster-image_png">
-      <init_from>icra2019-poster-image.png</init_from>
+      <init_from>../materials/textures/icra2019-poster-image.png</init_from>
     </image>
     <image id="FetchitChallenge_jpg" name="FetchitChallenge_jpg">
-      <init_from>FetchitChallenge.jpg</init_from>
+      <init_from>../materials/textures/FetchitChallenge.jpg</init_from>
     </image>
   </library_images>
   <library_effects>
