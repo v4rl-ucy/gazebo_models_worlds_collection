@@ -67,6 +67,37 @@
       </link>
     </model>
 
+    <actor name="moving_box_actor">
+      <pose>0 0 1 0 0 0</pose>
+      <skin>
+        <filename>model://moving_box/meshes/moving_box.dae</filename>
+        <scale>1.0</scale>
+      </skin>
+      <animation name="move">
+        <filename>model://moving_box/meshes/moving_box.dae</filename>
+        <scale>1.0</scale>
+      </animation>
+      <script>
+        <loop>true</loop>
+        <delay_start>0.0</delay_start>
+        <auto_start>true</auto_start>
+        <trajectory id="0" type="linear">
+          <waypoint>
+            <time>0.0</time>
+            <pose>-10 0 1 0 0 0</pose>
+          </waypoint>
+          <waypoint>
+            <time>50.0</time>
+            <pose>10 0 1 0 0 0</pose>
+          </waypoint>
+          <waypoint>
+            <time>100.0</time>
+            <pose>-10 0 1 0 0 0</pose>
+          </waypoint>
+        </trajectory>
+      </script>
+    </actor>
+
     <!-- Environment -->
     <include>
       <name>city_terrain_1</name>
