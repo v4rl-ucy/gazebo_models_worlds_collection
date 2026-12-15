@@ -67,7 +67,7 @@
       </link>
     </model>
 
-    <actor name="moving_box_actor">
+    <!-- <actor name="moving_box_actor">
       <pose>0 0 1 0 0 0</pose>
       <skin>
         <filename>model://moving_box/meshes/moving_box.dae</filename>
@@ -96,7 +96,7 @@
           </waypoint>
         </trajectory>
       </script>
-    </actor>
+    </actor> -->
 
     <!-- Environment -->
     <include>
